@@ -1451,3 +1451,32 @@ export const pizzaMoreInfos = {
     "* Possibilité halal", "** Disponible en stock selon arrivage"
   ]
 };
+
+
+export const propositionsDuMois = {
+  propositionsDuChef: [
+    {
+      title: "Bruschetta ricotta, champignons & noix",
+      description: "Tranches de pain de campagne grillées, ricotta fouettée, champignons rôtis et éclats de noix."
+    },
+    {
+      title: "Paccheri au ragoût blanc & truffe",
+      description: "Pâtes artisanales, ragoût de viande mijoté, champignons sautés, crème parfumée à la truffe et Parmigiano."
+    },
+    {
+      title: "Zuppa Inglese",
+      description: "Traditionnel d'Italie, biscuit au marasquin, crème pâtissière vanille et crème chocolat intense."
+    },
+    {
+      title: "",
+      description: ""
+    }
+  ],
+  pizzaDuMois: [
+    {
+      mois: "Décembre",
+      title: "La Tartufo & Mortadella",
+      description: "Base blanche, fior di latte, crème de truffe noire, mortadelle Bologna IGP, stracciatella et zeste de limone."
+    }
+  ]
+};
