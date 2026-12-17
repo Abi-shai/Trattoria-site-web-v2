@@ -250,7 +250,7 @@ const Home = () => {
           </div>
           <div className="homepage-ctas">
             <a
-              href="https://trattoriadaalex.mon-restau.com/"
+              href="https://trattoria-da-alex.wl.booknbook.com/booking"
               className="buttonPrimary cta"
               target='_blank'
             >
