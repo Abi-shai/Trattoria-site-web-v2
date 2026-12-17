@@ -7,6 +7,8 @@ import UserFeedback from "../../../user-feedback";
 import { DividerOnHome } from "../../../components/divider/Divider";
 
 import HeroSectionImage from '../../../assets/images/hero-section.png';
+
+import { COMMANDE_LINK, RESERVATION_LINK } from '../../../external-links';
 import PizzeImage from '../../../assets/images/carte/pizze.png';
 import CicchettiImage from '../../../assets/images/carte/cicchetti.png';
 import AntipastiImage from '../../../assets/images/carte/antipasti.png';
@@ -248,11 +250,20 @@ const Home = () => {
           </div>
           <div className="homepage-ctas">
             <a
-              href="https://trattoria-da-alex.wl.booknbook.com/booking"
+              href={COMMANDE_LINK}
               className="buttonPrimary cta"
-              target='_blank'
+              target="_blank"
+              rel="noopener noreferrer"
             >
-              Commander en ligne / Réserver une place
+              Passer une commande
+            </a>
+            <a
+              href={RESERVATION_LINK}
+              className="buttonSecondary cta"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Réserver une table
             </a>
           </div>
         </div>

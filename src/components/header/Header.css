@@ -185,6 +185,11 @@
     .reserve-and-order {
       position: relative;
 
+      /* Deux actions distinctes : commander une livraison, reserver une table */
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+
       @media (max-width: 1080px) {
         display: none;
       }

@@ -10,6 +10,8 @@ import { ButtonPrimary } from "../Button/Button";
 
 import ChevronDown from '../../assets/icons/chevron-down.svg?react';
 import HamMenu from '../../assets/icons/ham-menu.svg?react';
+
+import { COMMANDE_LINK, RESERVATION_LINK } from '../../external-links';
 import Close from '../../assets/icons/close.svg?react';
 import TrattoriaLogo from '../../assets/images/trattoria.png';
 
@@ -181,8 +183,11 @@ const Header = () => {
               </nav>
 
               <div className="reserve-and-order">
-                <a href="https://trattoria-da-alex.wl.booknbook.com/booking" target="_blank" className="buttonPrimary click-button">
-                  <p className="cta">Commander / Réserver</p>
+                <a href={COMMANDE_LINK} target="_blank" rel="noopener noreferrer" className="buttonPrimary click-button">
+                  <p className="cta">Commander</p>
+                </a>
+                <a href={RESERVATION_LINK} target="_blank" rel="noopener noreferrer" className="buttonSecondary click-button">
+                  <p className="cta">Réserver</p>
                 </a>
               </div>
 
@@ -495,8 +500,11 @@ const Header = () => {
               </nav>
 
               <div className="reserve-and-order">
-                <a href="https://trattoria-da-alex.wl.booknbook.com/booking" target="_blank" className="buttonPrimary click-button">
-                  <p className="cta">Commander / Réserver</p>
+                <a href={COMMANDE_LINK} target="_blank" rel="noopener noreferrer" className="buttonPrimary click-button">
+                  <p className="cta">Commander</p>
+                </a>
+                <a href={RESERVATION_LINK} target="_blank" rel="noopener noreferrer" className="buttonSecondary click-button">
+                  <p className="cta">Réserver</p>
                 </a>
               </div>
 
