@@ -122,7 +122,7 @@ const Contacts = () => {
               <p className="heading">Localisez le restaurant</p>
               <a
                 href="https://www.google.com/maps/place/Trattoria+da+Alex/@14.6949747,-17.4582078,21z/data=!4m6!3m5!1s0xec1728d6282c7db:0xbe593fe37536a37e!8m2!3d14.6949747!4d-17.4579342!16s%2Fg%2F11bwm5njlw?entry=tts&g_ep=EgoyMDI1MDgyNS4wIPu8ASoASAFQAw%3D%3D&skid=fc09bffb-03d7-41a3-ba69-94ffc0b0f4cc"
-                target="blank"
+                target="_blank"
                 className="content"
               >Point E Boulevard de l'Est, Dakar Sénégal</a>
             </div>

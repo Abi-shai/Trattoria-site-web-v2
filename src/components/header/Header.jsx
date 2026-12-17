@@ -181,7 +181,7 @@ const Header = () => {
               </nav>
 
               <div className="reserve-and-order">
-                <a href="https://trattoria-da-alex.wl.booknbook.com/booking" target="blank" className="buttonPrimary click-button">
+                <a href="https://trattoria-da-alex.wl.booknbook.com/booking" target="_blank" className="buttonPrimary click-button">
                   <p className="cta">Commander / Réserver</p>
                 </a>
               </div>
@@ -495,7 +495,7 @@ const Header = () => {
               </nav>
 
               <div className="reserve-and-order">
-                <a href="https://trattoria-da-alex.wl.booknbook.com/booking" target="blank" className="buttonPrimary click-button">
+                <a href="https://trattoria-da-alex.wl.booknbook.com/booking" target="_blank" className="buttonPrimary click-button">
                   <p className="cta">Commander / Réserver</p>
                 </a>
               </div>
