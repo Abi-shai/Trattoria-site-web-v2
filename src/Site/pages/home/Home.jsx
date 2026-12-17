@@ -4,7 +4,6 @@ import useEmblaCarousel from 'embla-carousel-react';
 
 import UserFeedback from "../../../user-feedback";
 
-import { ButtonNavLink, ButtonPrimary, ButtonSecondary } from "../../../components/Button/Button";
 import { DividerOnHome } from "../../../components/divider/Divider";
 
 import HeroSectionImage from '../../../assets/images/hero-section.png';
@@ -223,7 +222,6 @@ const MenuAndTestimonials = ({ currentDay }) => {
 const Home = () => {
 
   const [currentDay, setCurrentDay] = useState(0);
-  const lotsGameLink = "https://trattoriadaalex.mon-restau.com/drw-1/";
 
   useEffect(() => {
     const currentDate = new Date();
@@ -256,7 +254,6 @@ const Home = () => {
             >
               Commander en ligne / Réserver une place
             </a>
-            {/* <ButtonSecondary content="Tenter de gagner un bon d'achat" hasHref={lotsGameLink} target="blank" /> */}
           </div>
         </div>
 
